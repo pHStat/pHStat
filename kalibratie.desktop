@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Kalibratie Formulier
+Exec=python3 /pad/naar/kalibratie.py
+Icon=/pad/naar/icoon.png
+Type=Application
+Terminal=false

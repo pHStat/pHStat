@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Kalibratie Formulier
+Exec=python3 /home/admin/pHStat/Python/Interface.py
+Icon=Icon=utilities-terminal
+Type=Application
+Terminal=false

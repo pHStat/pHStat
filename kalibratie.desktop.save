@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Kalibratie Formulier
+Exec=python3 /home/admin/pHStat/Python/kalibratie.py
+Icon=/pad/naar/icoon.png
+Type=Application
+Terminal=false
